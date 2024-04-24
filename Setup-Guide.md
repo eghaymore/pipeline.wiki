@@ -1,1 +1,0 @@
-Welcome! The web app is hosted at (somewhere..) and you can interact with it there if you'd like. You will not be able to insert data using the live version, but you can query the database. If you prefer, you can setup the database & server locally and do whatever you want with it, which these guides will cover for Windows, Mac, and Linux. 
